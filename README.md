@@ -1,29 +1,29 @@
-# Hi, I'm Wakameli Kabole Fredrick 👋
+Hi, I'm Wakameli Kabole Fredrick 👋
 
-Python & C++ Developer from Kampala, Uganda.
+Python & C++ Developer | Quantitative Economics & Data Analytics
+📍 Kampala / Mukono, Uganda
+I build data pipelines, statistical forecasting models, and automation tools that turn raw numbers into actionable insights.
+🌐 Live Portfolio & EUR/USD Market Dashboard: wackyfredo.github.io
 
-## What I Do
-- 🐍 **Python** - Scripts, automation, and projects
-- ⚡ **C++** - Fast programs, problem solving
-- 🌱 Learning and building every day
+🚀 Featured Projects
 
-## About Me
-My name is Wakameli Kabole Fredrick. I'm a developer based in Kampala, Uganda, focused on Python and C++.
+• UBOS District Population Forecasting
+An object-oriented Python and NumPy forecasting pipeline built to model 5-year district-level population projections for Uganda Bureau of Statistics (UBOS) planning.
+• Live Portfolio & EUR/USD Market Dashboard
+A responsive personal portfolio website hosted on GitHub Pages featuring a real-time EUR/USD & UGX exchange rate dashboard, two-way currency converter, and HTML5 Canvas trend chart.
+• Data Science Lifecycle Pipeline
+An end-to-end data science workflow covering data cleaning, exploratory data analysis (EDA), feature engineering, and predictive modeling in Python.
+• Python Automation & Algorithmic Mini-Project
+Modular Python implementation focused on structured data processing and algorithmic problem-solving.
 
-## Connect
-- GitHub: github.com/wackyfredo
+🛠️ Technical Stack
 
-<!--
-**wackyfredo/wackyfredo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+• Languages: Python, C++, SQL, HTML5, CSS3, JavaScript
+• Data & Quantitative Tools: NumPy, Pandas, Econometric & Statistical Forecasting, Object-Oriented Programming (OOP)
+• Developer Tools: Git, GitHub, GitHub Pages, Jupyter Notebook, VS Code
 
-Here are some ideas to get you started:
+📫 Connect With Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Portfolio: wackyfredo.github.io
+• Blog: wackycorps.wordpress.com
+• Instagram: @wakameli_fredrick
